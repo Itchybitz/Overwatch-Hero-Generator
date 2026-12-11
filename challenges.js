@@ -153,6 +153,10 @@ const CHALLENGES = {
       "Claim every lucky arrow was precisely as planned, no matter how obvious the spray.",
       "Deliver one piece of samurai wisdom to the team after every elimination.",
     ],
+    "Hudson": [
+      "Announce case closed in your best hard-boiled detective voice after every elimination.",
+      "Deliver a gritty noir monologue about this city every time you use Lights Out.",
+    ],
     "Mei": [
       "Apologize cheerfully every time your ice wall inconveniences your own team.",
       "Wave at every enemy caught in your Blizzard before doing anything else.",

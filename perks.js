@@ -12,7 +12,7 @@ const PERKS = {
       },
       {
         "name": "Speed Serum",
-        "desc": "Nano Boost grants a 30% movement speed boost to both Ana and her target.",
+        "desc": "Nano Boost grants a 25% movement speed boost to both Ana and her target.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2dc4cdf319916abf18c9972b4fb8d14e5dd92e319960b36846c270b3bd5ffa4f.png"
       }
     ],
@@ -24,7 +24,7 @@ const PERKS = {
       },
       {
         "name": "Headhunter",
-        "desc": "Biotic Rifle can crit enemies.",
+        "desc": "Biotic Rifle scoped shots can crit enemies.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/fe56a0ef536dd3f17d3c7728151ff60ef1a48071e93c2071c095f4e1712e6721.png"
       }
     ]
@@ -45,7 +45,7 @@ const PERKS = {
     "major": [
       {
         "name": "Short Fuse",
-        "desc": "Impacting an enemy with Inferno Rush reduces its cooldown by 1.5 seconds.",
+        "desc": "Impacting an enemy with Inferno Rush reduces its cooldown by 1 second.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6aedcee19eff304025cefdba8f089cf356293389088f53c8c6f4de11a008ba63.png"
       },
       {
@@ -64,7 +64,7 @@ const PERKS = {
       },
       {
         "name": "Double-Barreled",
-        "desc": "Knocking an enemy back with Coach Gun allows you use it one extra time within 2 seconds.",
+        "desc": "Knocking an enemy back with Coach Gun allows you to use it one extra time within 2 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cb7352dd49a08b2b95183a0ae7ef831f711754167e84968316c72052ec0affe8.png"
       }
     ],
@@ -149,7 +149,7 @@ const PERKS = {
     "major": [
       {
         "name": "Inspiring Strike",
-        "desc": "Shield Bash grants 30% increased movement speed for 2 seconds. Inspire's healing is instant when activated by Shield Bash.",
+        "desc": "Shield Bash grants 25% increased movement speed for 2 seconds. Inspire's healing is instant when activated by Shield Bash.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a1a518ab82a42370401a2b3e4284e7efca3f2eb4bc2dd55d11755ea192afcae8.png"
       },
       {
@@ -168,7 +168,7 @@ const PERKS = {
       },
       {
         "name": "Giddy Up",
-        "desc": "After using Combat Roll, Cassidy gains a 60% movement speed boost that decays over 1.5 seconds.",
+        "desc": "After using Combat Roll, Cassidy gains a 45% movement speed boost that decays over 2 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b0d48ad9c8bdf1ce4ec5aeb9fe01b8fe8c1db55e4a5c411eedb74a7c41967526.png"
       }
     ],
@@ -201,7 +201,7 @@ const PERKS = {
     "major": [
       {
         "name": "Overstrike",
-        "desc": "Surging Strike gains 150% lifesteal.",
+        "desc": "Surging Strike gains 125% lifesteal.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b87f463706a6816a371f8c8b0cb62cd77f33860e85baa19998dd2aad97f89662.png"
       },
       {
@@ -220,7 +220,7 @@ const PERKS = {
       },
       {
         "name": "Extended Boosters",
-        "desc": "Hitting an enemy with Boosters deals 40% increased damage and extends the duration by 0.5 seconds.",
+        "desc": "Hitting an enemy with Boosters deals 40% increased damage and extends the duration by 0.4 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b608a2bec9030da11e1ba0aaaa09276ab5bbd50f5c4b29b937c6fea7292145b0.png"
       }
     ],
@@ -253,7 +253,7 @@ const PERKS = {
     "major": [
       {
         "name": "Transfusion",
-        "desc": "Reduce Infuse's cooldown from damage and healing dealt.",
+        "desc": "Reduce Infuse's cooldown from damage dealt.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d4231c031993e68b5cd6359ca35be5f1bac7571f0619ada25cd30f48e9091e5a.png"
       },
       {
@@ -336,7 +336,7 @@ const PERKS = {
       },
       {
         "name": "Focused Rush",
-        "desc": "Focusing Beam's range is increased by 8 meters and movement speed is increased by 25% when active.",
+        "desc": "Focusing Beam's range is increased by 8 meters and movement speed is increased by 20% when active.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/13a06093b579b9a0588d37534cf8fd8f31e3c129f67b3585b58dca171fcdca68.png"
       }
     ]
@@ -350,7 +350,7 @@ const PERKS = {
       },
       {
         "name": "Enhanced Agility",
-        "desc": "Siphon Blaster’s movement speed bonus is increased by 20% while not firing.",
+        "desc": "Siphon Blaster’s movement speed bonus is increased by 15% while not firing.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0a82995c66a16506c6637fa41deefa87b913bb398126e68091ff308f544d9219.png"
       }
     ],
@@ -471,6 +471,32 @@ const PERKS = {
       }
     ]
   },
+  "Hudson": {
+    "minor": [
+      {
+        "name": "Storm Protection",
+        "desc": "Weatherproof lasts 1 additional second.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/65d68f9958be81bbcf7f9693d1ab1a6c569e1ff7661d62a16b171181fc099d47.png"
+      },
+      {
+        "name": "Wiretap",
+        "desc": "Health packs restore 30 additional health and reveal enemies that pick them up.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0101d3286c4d332e41a105e296d8054fc767b82989029eef4da3b5519e80777f.png"
+      }
+    ],
+    "major": [
+      {
+        "name": "Static Recharge",
+        "desc": "Convert 100 health to shields. Roughhouse regenerates 75 shields over 2 seconds on impact.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ef0eeb9617c5520dfbf173992812b42da4868cd1e1dbcb94af593a1f22e248ba.png"
+      },
+      {
+        "name": "Knockout",
+        "desc": "Eliminations reset the cooldown of Roughhouse.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d1e05d0d57d37796bdef25fce7329b3872e6bbe3bd9c2ca932b6d7674f808603.png"
+      }
+    ]
+  },
   "Illari": {
     "minor": [
       {
@@ -501,7 +527,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Ulterior Motive",
-        "desc": "15% of Biotic Pawjectiles healing recovers fuel.",
+        "desc": "12% of Biotic Pawjectiles healing recovers fuel.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1d18749d884a8c09dfa5789c5f31eb99f6c78e4b93b3268960f60730abcaf924.png"
       },
       {
@@ -622,7 +648,7 @@ const PERKS = {
       },
       {
         "name": "Foxtrot",
-        "desc": "Protection Suzu grants allies 30% increased movement speed for 4 seconds.",
+        "desc": "Protection Suzu grants allies 25% increased movement speed for 4 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cd3b70802f80c187212db9a9db342e6aa4f0cd349d1979055e52eb7539a8cc30.png"
       }
     ]
@@ -636,7 +662,7 @@ const PERKS = {
       },
       {
         "name": "Dashing Escape",
-        "desc": "Rejuvenating Dash's distance is increased by 30%.",
+        "desc": "Rejuvenating Dash's distance is increased by 20%.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/3fd45b41f03f1d54652bf4581c7894cbef10a3b6dfe0f3a13132537cf0b4ff58.png"
       }
     ],
@@ -709,7 +735,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Skating Rink",
-        "desc": "Allies within Blizzard gain 25% increased movement speed and heal for 50 health per second.",
+        "desc": "Allies within Blizzard gain 20% increased movement speed and heal for 50 health per second.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/10f6bf7a34140e74cf639ae596ccaaf4a84d2850f7b4058662a922ce45c58515.png"
       },
       {
@@ -740,7 +766,7 @@ const PERKS = {
       },
       {
         "name": "Winged Reach",
-        "desc": "Guardian Angel's range is increased by 30%.",
+        "desc": "Guardian Angel's range is increased by 20%.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/77e68b4b2cdab6bdbb2509b8dcaf964cbbaffa14523b72d1fe512abc87f3576f.png"
       }
     ],
@@ -778,7 +804,7 @@ const PERKS = {
       },
       {
         "name": "Quickstep",
-        "desc": "While Katashiro Return is active, allies within Remedy Aura gain 20% increased movement speed.",
+        "desc": "While Katashiro Return is active, allies within Remedy Aura gain 15% increased movement speed.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d29b3404035091c9429058c468bef3b7cd9299a366e8fa203ef343177db586bd.png"
       }
     ]
@@ -896,7 +922,7 @@ const PERKS = {
       },
       {
         "name": "Lingering Wraith",
-        "desc": "Leaving Wraith Form grants 30% movement speed for 2 seconds.",
+        "desc": "Leaving Wraith Form grants 20% movement speed for 2 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6fe85e04ebeacfca484fbd776da1bf7935102577c30a5d9e9b12ad7e859cc415.png"
       }
     ],
@@ -908,7 +934,7 @@ const PERKS = {
       },
       {
         "name": "Trigger Finger",
-        "desc": "Refresh Dire Triggers' cooldown whenever using an ability or reloading.",
+        "desc": "Refresh Dire Triggers' cooldown whenever using an ability.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/668cd4b407c22f66b8c0f703c352293542dce4d6e0535efd2fb4f2123ff8ed1a.png"
       }
     ]
@@ -995,7 +1021,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Full Flight",
-        "desc": "Increase Anchor Drone flight and grapple ranges by 25%.",
+        "desc": "Increase Anchor Drone flight and grapple ranges by 20%.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/87310bf39feb0d3fb4d672e3f4a78a212c678971301fc33abc5bf619431474f9.png"
       },
       {
@@ -1064,7 +1090,7 @@ const PERKS = {
       },
       {
         "name": "Dual Thrusters",
-        "desc": "Power Slide gains an additional charge and its jump height shifts to lateral movement.",
+        "desc": "Power Slide gains an additional charge and its jump height shifts to lateral movement. Increases cooldown by 2 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78ec26ed402e4ea8a1a2cafcbab9759f35886d3d529c7fa653527cd554f2ed9f.png"
       }
     ]
@@ -1085,7 +1111,7 @@ const PERKS = {
     "major": [
       {
         "name": "Full Stride",
-        "desc": "Sprint's movement speed bonus gradually increases by an additional 25% over 2 seconds.",
+        "desc": "Sprint's movement speed bonus gradually increases by an additional 20% over 1.5 seconds.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/062d822ee3836054bd987c73831c74c87f9e18ce74b7ceec14e0450d582aa524.png"
       },
       {
@@ -1151,7 +1177,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Hammer Time",
-        "desc": "Move 20% faster while Forge Hammer is equipped.",
+        "desc": "Move 15% faster while Forge Hammer is equipped.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d60050f7eff6fa99e2914cceacd5fcc2e5bec6b1c898155246743d51be4bebc4.png"
       },
       {
@@ -1229,7 +1255,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Deep Burrow",
-        "desc": "Drill Dash distance is 75% longer while burrowed.",
+        "desc": "Drill Dash distance is 50% longer while burrowed.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/74c79013c0286944d1b98298ed164d3d7d8f8c4248c3369af265fecadb7154b1.png"
       },
       {
@@ -1281,7 +1307,7 @@ const PERKS = {
     "minor": [
       {
         "name": "Electric Charge",
-        "desc": "Winston gains 10% movement speed for each enemy he is damaging with Tesla Cannon's primary fire, up to 30%.",
+        "desc": "Winston gains 7% movement speed for each enemy he is damaging with Tesla Cannon's primary fire, up to 30%.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cd3ce407e3817830cf930bdf156b96669a9d811f73a2ed9cd421e6b27b64cc9c.png"
       },
       {
@@ -1298,7 +1324,7 @@ const PERKS = {
       },
       {
         "name": "Revitalizing Barrier",
-        "desc": "Barrier Projector heals allies within it for 35 health per second.",
+        "desc": "Barrier Projector heals allies within it for 30 health per second.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/92c7620c5f92eb1eabb51b9ffeeab93e6be9e0966e7981b3cf515f3fe6ae27ae.png"
       }
     ]
@@ -1306,9 +1332,9 @@ const PERKS = {
   "Wrecking Ball": {
     "minor": [
       {
-        "name": "Steamroller",
-        "desc": "Roll impacts deal 100% more damage to Tanks.",
-        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/61ba1ca38638f3d83c7feaf3370ae8040c72bc49e77bad42a311d36031363155.png"
+        "name": "Pack Rat",
+        "desc": "Health Packs heal an additional 100 health.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7b290a4d50bdca77dddcfb44628fb3c26609f2a65873626c060ea21b555e6712.png"
       },
       {
         "name": "Multi-Ball",
@@ -1323,9 +1349,9 @@ const PERKS = {
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/3647153c08c0af7933fa49fff4669ff44db4fb20aa893a047307c08da5288115.png"
       },
       {
-        "name": "Adaptive Barrier",
-        "desc": "Adaptive Shield generates a 1 second barrier on activation.",
-        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/91c944d1e02f4bf1619b3b2f81d4af774a08c61d2974ee956e501dfc21a20f41.png"
+        "name": "Steamroller",
+        "desc": "Roll impacts deal 125% more damage to Tanks.",
+        "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/61ba1ca38638f3d83c7feaf3370ae8040c72bc49e77bad42a311d36031363155.png"
       }
     ]
   },
@@ -1364,7 +1390,7 @@ const PERKS = {
       },
       {
         "name": "Spotter",
-        "desc": "Projected Barrier activates ally health regeneration and increases their movement speed by 20%.",
+        "desc": "Projected Barrier activates ally health regeneration and increases their movement speed by 15%.",
         "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/198c67146cb8a79d7584fab1a0762bc9bba2f37e24852bf716dc9587acffecbc.png"
       }
     ],

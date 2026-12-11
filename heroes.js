@@ -55,6 +55,8 @@ const HEROES = [
     img: "https://d15f34w2p8l1cc.cloudfront.net/overwatch/156b12c20b1aea872c1eeb5bb37a7de1047b2ab30ecefd0663a8925badde1ea8.png" },
   { name: "Hanzo", role: "damage", color: "#d1b954",
     img: "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png" },
+  { name: "Hudson", role: "damage", color: "#d9a435",
+    img: "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png" },
   { name: "Junkrat", role: "damage", color: "#ecbd53",
     img: "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7660b9fc6f25f30858fdd8797fe0d52b2306f1e78fef99843f58a274e69af046.png" },
   { name: "Mei", role: "damage", color: "#6faadc",
